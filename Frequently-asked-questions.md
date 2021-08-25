@@ -18,9 +18,9 @@ If that does not work, do a
 docker pull wulffern/ciceda:ubuntu_latest
 ```
 
-# How I have to use VNC client if I already have a linux or mac?
+# Do I have to use VNC client if I already have a linux or mac?
 
-No. You can forward the display via X directly. 
+No. You can forward the display via X directly. But I've experience on my mac that the X looses connections sometimes.
 
 Assuming you're running bash/zsh (check with `echo $SHELL`)
 
